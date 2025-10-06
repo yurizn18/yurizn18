@@ -1,4 +1,4 @@
-## olá, sou o yurizn18
+## olá, sou o Yuri Duarte
 
 
 - 🔭 iniciante em programação...
